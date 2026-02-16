@@ -3,7 +3,7 @@
 
 // 📝 Enunciado
 
-// Tienes el siguiente array de objetos:
+// Tienes el siguiearray de objetos:
 
 // const heroes = [
 // { nombre: "Iron Man", nivel: 5, equipo: "Avengers" },
